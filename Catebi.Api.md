@@ -1,1 +1,1 @@
-Welcome to the Catebi.Map wiki!
+Welcome to the Catebi.Api wiki!
